@@ -1,0 +1,21 @@
+{
+  "name": "tempest",
+  "displayName": "tempest",
+  "description": "A vibrant, high-contrast theme for VS Code. Enjoy :)",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.104.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Tempest",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Tempest-color-theme.json"
+      }
+    ]
+  }
+}
