@@ -1,10 +1,33 @@
 {
 	"name": "Tempest",
 	"colors": {
-		"editor.background": "#263238",
-		"editor.foreground": "#eeffff",
-		"activityBarBadge.background": "#007acc",
-		"sideBarTitle.foreground": "#bbbbbb"
+		"editor.background": "#070732", //#263238 //purple: #191830
+		"editor.foreground": "#ffffff", //#eeffff
+		"editorLineNumber.foreground": "#ffffff",
+		"activityBar.background": "#050520",
+		"activityBar.foreground": "#ffffff",
+		"activityBarBadge.background": "#3d09eb", //#007acc
+		"sideBar.background": "#070727", //#070727
+		"sideBar.foreground": "#ffffff",
+		//"sideBarTitle.background": "#3f48be",
+		"sideBarTitle.foreground": "#ffffff", //#bbbbbb
+		"titleBar.activeBackground": "#23123f", //#23123f
+		"tab.activeBackground": "#3c017e", //#6405d1 
+		"tab.inactiveBackground": "#11012c",
+		"icon.foreground": "#ffffff",
+		"button.background": "#5b50ef96",
+		"button.foreground": "#ffffff",
+		"terminal.background": "#000000",
+		"outputView.background": "#060627",
+		"statusBar.background": "#149367", //#149367
+		//"banner.background": "#FF0000",
+		"dropdown.background": "#290975",
+		"input.background": "#301e5a",
+		"input.foreground": "#FFFFFF",
+		//"menu.background": "#FF0000",
+		"editorWidget.background": "#1b0763",
+		"editorWidget.foreground": "#FFFFFF",
+		//"panel.background": "#0b022b",
 	},
 	"tokenColors": [
 		{
@@ -15,7 +38,7 @@
 			],
 			"settings": {
 				"fontStyle": "italic",
-				"foreground": "#00aeff"
+				"foreground": "#767676"
 			}
 		},
 		{
@@ -55,7 +78,7 @@
 				"storage.modifier"
 			],
 			"settings": {
-				"foreground": "#C792EA"
+				"foreground": "#6efde8"
 			}
 		},
 		{
@@ -86,7 +109,7 @@
 				"markup.deleted.git_gutter"
 			],
 			"settings": {
-				"foreground": "#f07178"
+				"foreground": "#f07178" //
 			}
 		},
 		{
@@ -108,7 +131,7 @@
 				"meta.block variable.other"
 			],
 			"settings": {
-				"foreground": "#f07178"
+				"foreground": "#bd97ff" //#f07178
 			}
 		},
 		{
@@ -165,7 +188,7 @@
 				"support.type.sys-types"
 			],
 			"settings": {
-				"foreground": "#a173c2" //set
+				"foreground": "#a173c2" //#a173c2
 			}
 		},
 		{
