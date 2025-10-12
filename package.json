@@ -3,6 +3,11 @@
   "displayName": "tempest",
   "description": "A vibrant, high-contrast theme for VS Code. Enjoy :)",
   "version": "1.0.0",
+  "repository": {
+    "type": "git",
+    "url": "git://github.com/julianmaynes16/TempestTheme.git"
+  }
+
   "engines": {
     "vscode": "^1.104.0"
   },
