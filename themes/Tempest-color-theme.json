@@ -1,33 +1,33 @@
 {
 	"name": "Tempest",
 	"colors": {
-		"editor.background": "#070732", //#263238 //purple: #191830
-		"editor.foreground": "#ffffff", //#eeffff
+		"editor.background": "#070732",
+		"editor.foreground": "#ffffff",
 		"editorLineNumber.foreground": "#ffffff",
 		"activityBar.background": "#050520",
 		"activityBar.foreground": "#ffffff",
-		"activityBarBadge.background": "#3d09eb", //#007acc
-		"sideBar.background": "#070727", //#070727
+		"activityBarBadge.background": "#3d09eb",
+		"sideBar.background": "#070727",
 		"sideBar.foreground": "#ffffff",
-		//"sideBarTitle.background": "#3f48be",
-		"sideBarTitle.foreground": "#ffffff", //#bbbbbb
-		"titleBar.activeBackground": "#23123f", //#23123f
-		"tab.activeBackground": "#3c017e", //#6405d1 
+		"sideBarTitle.foreground": "#ffffff",
+		"titleBar.activeBackground": "#23123f",
+		"tab.activeBackground": "#3c017e",
 		"tab.inactiveBackground": "#11012c",
 		"icon.foreground": "#ffffff",
 		"button.background": "#5b50ef96",
 		"button.foreground": "#ffffff",
-		"terminal.background": "#000000",
-		"outputView.background": "#060627",
-		"statusBar.background": "#149367", //#149367
-		//"banner.background": "#FF0000",
+		"terminal.background": "#040419",
+		"outputView.background": "#040419",
+		"statusBar.background": "#149367",
 		"dropdown.background": "#290975",
 		"input.background": "#301e5a",
 		"input.foreground": "#FFFFFF",
-		//"menu.background": "#FF0000",
 		"editorWidget.background": "#1b0763",
 		"editorWidget.foreground": "#FFFFFF",
-		//"panel.background": "#0b022b",
+		"editorGroupHeader.tabsBackground": "#05051e",
+		"list.hoverBackground": "#5b50ef96",
+		"list.activeSelectionBackground": "#655bf196",
+		"list.inactiveSelectionBackground": "#655bf196"
 	},
 	"tokenColors": [
 		{
@@ -45,10 +45,18 @@
 			"name": "Variables",
 			"scope": [
 				"variable",
+			],
+			"settings": {
+				"foreground": "#EEFFFF"
+			}
+		},
+		{
+			"name": "String Placeholder",
+			"scope": [
 				"string constant.other.placeholder"
 			],
 			"settings": {
-				"foreground": "#EEFFFF" //set
+				"foreground": "#ea44b8"
 			}
 		},
 		{
@@ -94,11 +102,58 @@
 				"punctuation.definition.tag.begin.html",
 				"punctuation.definition.tag.end.html",
 				"punctuation.section.embedded",
-				"keyword.other.template",
 				"keyword.other.substitution"
 			],
 			"settings": {
-				"foreground": "#89DDFF"
+				"foreground": "#89DDFF" //
+			}
+		},
+		{
+			"name": "Define",
+			"scope": [
+				"keyword.control.directive.define"
+			],
+			"settings": {
+				"foreground": "#fa3b88"
+			}
+		},
+		{
+			"name": "Include",
+			"scope": [
+				"keyword.control.directive.include"
+			],
+			"settings": {
+				"foreground": "#6aed32"
+			}
+		},
+		{
+			"name": "Preprocessor Conditonals",
+			"scope": [
+				"keyword.control.directive.conditional",
+				"keyword.control.directive.endif",
+				"keyword.control.directive.else",
+			],
+			"settings": {
+				"foreground": "#f35a5a"
+			}
+		},
+		{
+			"name": "Template",
+			"scope": [
+				"storage.type.template",
+				"keyword.other.template"
+			],
+			"settings": {
+				"foreground": "#e14545"
+			}
+		},
+		{
+			"name": "Typename",
+			"scope": [
+				"storage.type.template.argument.typename"
+			],
+			"settings": {
+				"foreground": "#65f1a4"
 			}
 		},
 		{
@@ -109,7 +164,7 @@
 				"markup.deleted.git_gutter"
 			],
 			"settings": {
-				"foreground": "#f07178" //
+				"foreground": "#f07178"
 			}
 		},
 		{
@@ -122,7 +177,7 @@
 				"keyword.other.special-method"
 			],
 			"settings": {
-				"foreground": "#82AAFF"
+				"foreground": "#9fbbf7"
 			}
 		},
 		{
@@ -131,7 +186,16 @@
 				"meta.block variable.other"
 			],
 			"settings": {
-				"foreground": "#bd97ff" //#f07178
+				"foreground": "#ffffff"
+			}
+		},
+		{
+			"name": "Variable property",
+			"scope": [
+				"variable.other.property"
+			],
+			"settings": {
+				"foreground": "#f5f5f6"
 			}
 		},
 		{
@@ -157,7 +221,7 @@
 				"keyword.other"
 			],
 			"settings": {
-				"foreground": "#1bdf9b" //set
+				"foreground": "#1bdf9b"
 			}
 		},
 		{
@@ -172,7 +236,7 @@
 				"meta.group.braces.curly constant.other.object.key.js string.unquoted.label.js"
 			],
 			"settings": {
-				"foreground": "#ffffff"
+				"foreground": "#f5b4e1"
 			}
 		},
 		{
@@ -181,14 +245,23 @@
 				"entity.name",
 				"support.type",
 				"support.class",
-				"support.other.namespace.use.php",
 				"meta.use.php",
-				"support.other.namespace.php",
 				"markup.changed.git_gutter",
 				"support.type.sys-types"
 			],
 			"settings": {
-				"foreground": "#a173c2" //#a173c2
+				"foreground": "#c36eff" // #a173c2
+			}
+		},
+		{
+			"name": "Namespace",
+			"scope": [
+				"entity.name.namespace",
+				"support.other.namespace.php",
+				"support.other.namespace.use.php",
+			],
+			"settings": {
+				"foreground": "#89eeb7"
 			}
 		},
 		{
