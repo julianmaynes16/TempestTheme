@@ -7,3 +7,6 @@ Check [Keep a Changelog](http://keepachangelog.com/) for recommendations on how 
 ## Added
 
 - Initial release
+
+## 1.0.1
+- Changed the debugging status bar

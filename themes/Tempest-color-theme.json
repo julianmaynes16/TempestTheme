@@ -19,6 +19,7 @@
 		"terminal.background": "#040419",
 		"outputView.background": "#040419",
 		"statusBar.background": "#149367",
+		"statusBar.debuggingBackground": "#0b4d27",
 		"dropdown.background": "#290975",
 		"input.background": "#301e5a",
 		"input.foreground": "#FFFFFF",

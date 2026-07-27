@@ -2,8 +2,8 @@
   "name": "tempesttheme",
   "displayName": "Tempest Theme",
   "description": "A vibrant, high-contrast theme for VS Code. Enjoy :)",
-  "version": "1.0.0",
-  "publisher": "JulianMaynes",
+  "version": "1.0.1",
+  "publisher": "TheLastPocket",
   "icon": "assets/icon.png",
   "repository": {
     "type": "git",
